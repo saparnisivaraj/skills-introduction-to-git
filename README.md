@@ -9,6 +9,7 @@ Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 Remember, it's self-paced so feel free to take a break! ☕️
 I am learning Git and GitHub using VS Code.
 This change was made on my feature-practice branch.
+This line was added directly from GitHub.
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/saparnisivaraj/skills-introduction-to-git/issues/1)
 
 ---
